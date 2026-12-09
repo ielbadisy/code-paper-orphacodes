@@ -1,0 +1,69 @@
+
+Attaching package: ‘basetable’
+
+The following objects are masked from ‘package:stats’:
+
+    aggregate, profile
+
+The following objects are masked from ‘package:utils’:
+
+    stack, unstack
+
+The following objects are masked from ‘package:base’:
+
+    colnames, drop, merge, rownames, split, subset, transform,
+    truncate, within
+
+Warning message:
+Supplementary Orphadata products are current, not pinned to 2026; see
+meta$products. 
+registry rows: 1906  target cases: 1587 
+
+deprecated  duplicate      excel     format     french      group       name 
+        40         19         40        167         52         30        134 
+  non_rare       none   obsolete       swap    synonym       typo    unknown 
+        10       1306         10         13         57         18         10 
+          issue before after
+     deprecated     40     0
+   duplicate_id     30    38
+     group_code     30    32
+ invalid_format     40     0
+        missing    278    31
+       non_rare     10     0
+       obsolete     10     0
+             ok   1458  1805
+        unknown     10     0
+           Var1 Freq
+1          code 1829
+2 name (French)   46
+3          none   31
+deprecated  duplicate      excel     format     french      group       name 
+     100.0      100.0      100.0      100.0      100.0      100.0      100.0 
+  non_rare       none   obsolete       swap    synonym       typo    unknown 
+       0.0      100.0        0.0      100.0      100.0       94.4        0.0 
+                          name orphanet_class class_low class_high true_n raw_n
+               Cystic fibrosis   1-5 / 10 000       100        500    477   396
+   Duchenne muscular dystrophy  1-9 / 100 000        10         90    114    87
+                  Hemophilia A  1-9 / 100 000        10         90     44    38
+            Sickle cell anemia   1-5 / 10 000       100        500    253   195
+               Phenylketonuria   1-5 / 10 000       100        500    315   256
+               Marfan syndrome   1-5 / 10 000       100        500    135   115
+            Huntington disease   1-5 / 10 000       100        500     74    59
+ Amyotrophic lateral sclerosis  1-9 / 100 000        10         90     10     6
+             Myasthenia gravis   1-5 / 10 000       100        500     90    71
+            Systemic sclerosis   1-5 / 10 000       100        500     75    59
+ harmonised_n harmonised_pct_true harmonised_in_class
+          477               100.0                TRUE
+          114               100.0               FALSE
+           44               100.0                TRUE
+          253               100.0                TRUE
+          314                99.7                TRUE
+          135               100.0                TRUE
+           74               100.0               FALSE
+           10               100.0                TRUE
+           90               100.0               FALSE
+           75               100.0               FALSE
+null device 
+          1 
+null device 
+          1 

@@ -1,0 +1,68 @@
+
+Attaching package: ‘basetable’
+
+The following objects are masked from ‘package:stats’:
+
+    aggregate, profile
+
+The following objects are masked from ‘package:utils’:
+
+    stack, unstack
+
+The following objects are masked from ‘package:base’:
+
+    colnames, drop, merge, rownames, split, subset, transform,
+    truncate, within
+
+Warning message:
+Supplementary Orphadata products are current, not pinned to 2026; see
+meta$products. 
+           relation ICD10 ICD11 ICD10_pct ICD11_pct
+              Exact   410  1029       6.2      15.5
+ ORPHAcode narrower  5873  4171      88.2      62.6
+  ORPHAcode broader   179    34       2.7       0.5
+    Not yet decided     3     0       0.0       0.0
+       No alignment   194  1425       2.9      21.4
+              icd10_codes              one_disorder        one_disorder_exact 
+                     2095                      1331                       322 
+              ten_or_more disorders_behind_ten_plus                    median 
+                      119                      3581                         1 
+                      max 
+                      542 
+ icd10 n_orphacodes n_exact
+ Q87.8          542       0
+ Q87.0          148       0
+ G11.4          102       0
+ Q93.5          101       0
+ Q82.8           99       0
+ G60.0           95       0
+ E88.8           89       0
+ Q87.1           89       0
+ G71.0           72       0
+ Q92.3           60       0
+                                                title
+    Other specified congenital malformation syndromes
+   Malformation syndromes affecting facial appearance
+                        Hereditary spastic paraplegia
+              Other deletions of part of a chromosome
+     Other specified congenital malformations of skin
+              Hereditary motor and sensory neuropathy
+                  Other specified metabolic disorders
+ Malformation syndromes associated with short stature
+                                   Muscular dystrophy
+                                Minor partial trisomy
+                                                                                                             examples
+                                                                3C syndrome; 3MC syndrome; Aase-Smith syndrome type 1
+                                 Ablepharon macrostomia syndrome; Acrocephalopolydactyly; Acrocraniofacial dysostosis
+ Autosomal dominant spastic ataxia type 1; Autosomal spastic paraplegia type 18; Autosomal spastic paraplegia type 30
+                10p13-p14 deletion syndrome; 10q22.3q23.3 microdeletion syndrome; 11q22.2q22.3 microdeletion syndrome
+                  Acrokeratoelastoidosis of Costa; Acrokeratosis verruciformis of Hopf; Autosomal dominant cutis laxa
+        Charcot-Marie-Tooth disease type 1A; Charcot-Marie-Tooth disease type 1B; Charcot-Marie-Tooth disease type 1C
+                            Autosomal recessive extra-oral halitosis; Björnstad syndrome; Ethylmalonic encephalopathy
+                                                                3M syndrome; Aarskog-Scott syndrome; Alazami syndrome
+                                        Becker muscular dystrophy; Bethlem muscular dystrophy; Distal anoctaminopathy
+         10q22.3q23.3 microduplication syndrome; 11p15.4 microduplication syndrome; 14q11.2 microduplication syndrome
+null device 
+          1 
+null device 
+          1 

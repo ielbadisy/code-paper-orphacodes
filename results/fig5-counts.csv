@@ -1,0 +1,11 @@
+"orphacode","name","ascertainment","orphanet_class","orphanet_source","class_low","class_high","true_n","raw_n","harmonised_n","raw_pct_true","harmonised_pct_true","harmonised_in_class"
+"586","Cystic fibrosis",0.95,"1-5 / 10 000","Europe",100,500,477,396,477,83,100,TRUE
+"98896","Duchenne muscular dystrophy",0.9,"1-9 / 100 000","Worldwide",10,90,114,87,114,76.3,100,FALSE
+"98878","Hemophilia A",0.85,"1-9 / 100 000","Europe",10,90,44,38,44,86.4,100,TRUE
+"232","Sickle cell anemia",0.6,"1-5 / 10 000","Europe",100,500,253,195,253,77.1,100,TRUE
+"716","Phenylketonuria",0.9,"1-5 / 10 000","Europe",100,500,315,256,314,81.3,99.7,TRUE
+"558","Marfan syndrome",0.4,"1-5 / 10 000","Europe",100,500,135,115,135,85.2,100,TRUE
+"399","Huntington disease",0.6,"1-5 / 10 000","Europe",100,500,74,59,74,79.7,100,FALSE
+"803","Amyotrophic lateral sclerosis",0.7,"1-9 / 100 000","Europe",10,90,10,6,10,60,100,TRUE
+"589","Myasthenia gravis",0.5,"1-5 / 10 000","Europe",100,500,90,71,90,78.9,100,FALSE
+"90291","Systemic sclerosis",0.45,"1-5 / 10 000","Europe",100,500,75,59,75,78.7,100,FALSE

@@ -1,0 +1,6 @@
+"relation","ICD10","ICD11","ICD10_pct","ICD11_pct"
+"Exact",410,1029,6.2,15.5
+"ORPHAcode narrower",5873,4171,88.2,62.6
+"ORPHAcode broader",179,34,2.7,0.5
+"Not yet decided",3,0,0,0
+"No alignment",194,1425,2.9,21.4
