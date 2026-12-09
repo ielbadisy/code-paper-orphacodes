@@ -1,0 +1,34 @@
+
+Attaching package: ‘basetable’
+
+The following objects are masked from ‘package:stats’:
+
+    aggregate, profile
+
+The following objects are masked from ‘package:utils’:
+
+    stack, unstack
+
+The following objects are masked from ‘package:base’:
+
+    colnames, drop, merge, rownames, split, subset, transform,
+    truncate, within
+
+Warning message:
+Supplementary Orphadata products are current, not pinned to 2026; see
+meta$products. 
+                                                             check     n fail
+                        Same ORPHAcodes in English and French 2026 11645    0
+                      Same decoded status label, English vs French 11645    0
+                        Same decoded type label, English vs French 11645    0
+                       Same decoded level label, English vs French 11645    0
+       Deprecated code with replacement resolves to an active code   337    0
+                       Active code left unchanged by orphaupdate()   500    0
+ Exact ICD-10 alignment of an active code recovered by orphafrom()   553    0
+   Every exact ICD-10 alignment recovered with active_only = FALSE   605    0
+                    orphaaggregate() total equals rows, level code  1906    0
+                orphaaggregate() total equals rows, level disorder  1906    0
+               orphaaggregate() total equals rows, level specialty  1906    0
+             orphaaggregate() total equals rows on the raw extract  1906    0
+                                   orphaprevref() one row per code  4285    0
+               orphaprevref() row is a documented point prevalence  4285    0

@@ -1,0 +1,101 @@
+"source","id","text","condition","orphacode","orphacode_name","orphacode_score"
+"FDA","144901","Treatment of acute myelocytic leukemia","acute myelocytic leukemia","520","Acute promyelocytic leukemia",0.893
+"FDA","916222","Treatment of Erythropoietic Protoporphyria","Erythropoietic Protoporphyria","659681","Erythropoietic porphyria",0.828
+"FDA","168603","Treatment of congenital FXIII deficiency","congenital FXIII deficiency","98878","Hemophilia A",0.963
+"FDA","111598","Treatment of pulmonary fibrosis.","pulmonary fibrosis","231500","Hermansky-Pudlak syndrome due to BLOC-3 deficiency",0.818
+"FDA","171803","Treatment of epithelial ovarian cancer","epithelial ovarian cancer","398934","Malignant epithelial tumor of ovary",1
+"FDA","829421","Treatment of Lymphatic Malformations","Lymphatic Malformations","2415","Rare lymphatic malformation",0.815
+"EMA","EU/3/16/1627","Treatment of post-transplantation lymphoproliferative disorders","post-transplantation lymphoproliferative disorders","70568","Post-transplant lymphoproliferative disease",0.8
+"FDA","667518","Treatment of Sanfilippo Syndrome IIIC (also known as Mucopolysaccharidosis IIIC/MPS IIIC)","Sanfilippo Syndrome IIIC","79271","Sanfilippo syndrome type C",0.808
+"EMA","EU/3/22/2629","Treatment of SCN8A developmental and epileptic encephalopathy","SCN8A developmental and epileptic encephalopathy","439218","KCNQ2-related developmental and epileptic encephalopathy",0.821
+"EMA","EU/3/15/1511","Treatment of plasminogen deficiency","plasminogen deficiency","722","Hypoplasminogenemia",0.917
+"EMA","EU/3/17/1856","Treatment of neuromyelitis optica spectrum disorders","neuromyelitis optica spectrum disorders","71211","Neuromyelitis optica spectrum disorder",0.974
+"FDA","1128425","treatment of NF2-related schwannomatosis (formerly NF2)","NF2-related schwannomatosis","637","Full NF2-related schwannomatosis",0.844
+"FDA","376912","Treatment of TNF-receptor associated periodic syndrome (TRAPS)","TNF-receptor associated periodic syndrome","32960","Tumor necrosis factor receptor 1 associated periodic syndrome",0.953
+"FDA","361411","Treatment of AA amyloidosis and AL amyloidosis","AA amyloidosis and AL amyloidosis","93560","AApoAI amyloidosis",0.833
+"FDA","802120","Treatment of hereditary spastic paraplegia 47","hereditary spastic paraplegia 47","685","Hereditary spastic paraplegia",0.906
+"EMA","EU/3/05/340","Treatment of myelodysplastic / myeloproliferative diseases","myelodysplastic / myeloproliferative diseases","98275","Myelodysplastic/myeloproliferative disease",0.977
+"FDA","144701","For use in the treatment of 1D10+ B cell non-Hodgkin's lymphoma","1D10+ B cell non-Hodgkin's lymphoma","171915","B-cell non-Hodgkin lymphoma",0.844
+"FDA","267108","Treatment of hereditary inclusion body myopathy-2","hereditary inclusion body myopathy-2","602","GNE myopathy",1
+"FDA","263208","Treatment of erythropoietic porphyrias","erythropoietic porphyrias","659681","Erythropoietic porphyria",0.96
+"FDA","900922","Treatment of extranodal NK/T cell lymphoma, nasal-type","extranodal NK/T cell lymphoma, nasal-type","86879","Extranodal nasal NK/T cell lymphoma",1
+"FDA","777920","Treatment of soft tissues sarcoma","soft tissues sarcoma","3394","Soft tissue sarcoma",0.95
+"FDA","349211","Treatment of non-small cell lung cancers that express desmocollin-3","non-small cell lung cancers","70573","Small cell lung cancer",0.815
+"EMA","EU/3/10/842","Treatment of squamous-cell carcinoma of the head and neck in patients undergoing radiotherapy","squamous-cell carcinoma of the head and neck","67037","Squamous cell carcinoma of head and neck",1
+"FDA","344211","Treatment of pediatric (defined as children less than 17 years of age) pulmonary arterial hypertension","pediatric pulmonary arterial hypertension","275766","Idiopathic pulmonary arterial hypertension",0.881
+"FDA","606617","Treatment of hyperimmunoglobulin E syndrome (HIES)","hyperimmunoglobulin E syndrome","343","Hyperimmunoglobulinemia D with periodic fever",0.853
+"FDA","23287","Treatment of the neuroleptic malignant syndrome.","the neuroleptic malignant syndrome","94093","Neuroleptic malignant syndrome",1
+"FDA","142001","Treatment of Acute Respiratory Distress Syndrome.","Acute Respiratory Distress Syndrome","70578","Adult acute respiratory distress syndrome",0.854
+"FDA","281909","Treatment of mitochondrial myopathy, encephalopathy, lactic acidosis with stroke-like episodes syndrome (MELAS)","mitochondrial myopathy, encephalopathy, lactic acidosis with stroke-like episodes syndrome","550","MELAS",1
+"EMA","EU/3/13/1172","Treatment of nodal marginal-zone lymphoma","nodal marginal-zone lymphoma","86867","Nodal marginal zone B-cell lymphoma",0.8
+"FDA","835821","Treatment of Myelodysplastic Syndromes","Myelodysplastic Syndromes","52688","Myelodysplastic syndrome",0.96
+"EMA","EU/3/03/138","Treatment of tricyclic anti-depressants poisoning","tricyclic anti-depressants poisoning","43117","Acute tricyclic antidepressant poisoning",0.8
+"FDA","693619","Treatment of pulmonary arterial hypertension (PAH) (pulmonary hypertension WHO Group 1)","pulmonary arterial hypertension (pulmonary hypertension","182090","Pulmonary arterial hypertension",1
+"FDA","216805","Treatment of adult Tay-Sachs disease","adult Tay-Sachs disease","309192","Tay-Sachs disease, adult form",1
+"FDA","1127925","treatment of limb-girdle muscular dystrophy type 2C/R5 (LGMD2C/R5)","limb-girdle muscular dystrophy type 2C/R5","353","Gamma-sarcoglycan-related limb-girdle muscular dystrophy R5",0.927
+"FDA","1091625","treatment of thymic epithelial tumors","thymic epithelial tumors","3398","Thymic epithelial neoplasm",0.958
+"FDA","150701","Treatment of iron overload in patients with hematologic disorders requiring chronic transfusion therapy","iron overload","220489","Rare hereditary hemochromatosis",1
+"FDA","588417","Treatment of soft tissue carcinoma","soft tissue carcinoma","3394","Soft tissue sarcoma",0.857
+"EMA","EU/3/12/1015","Treatment of infection-associated haemolytic uraemic syndrome","infection-associated haemolytic uraemic syndrome","544482","Infection-related hemolytic uremic syndrome",0.87
+"FDA","1086725","treatment of gastric, gastro-esophageal junction, and esophageal adenocarcinoma","gastric, gastro-esophageal junction, and esophageal adenocarcinoma","99976","Adenocarcinoma of the oesophagus and oesophagogastric junction",0.8
+"FDA","815321","Treatment of Immune Dysregulation Polyendocrinopathy X-linked (IPEX) Syndrome","Immune Dysregulation Polyendocrinopathy X-linked Syndrome","37042","Immune dysregulation-polyendocrinopathy-enteropathy-X-linked syndrome",0.826
+"FDA","935223","Treatment of Gastrointestinal Stromal Tumors","Gastrointestinal Stromal Tumors","44890","Gastrointestinal stromal tumor",0.968
+"EMA","EU/3/12/1071","Treatment of tumour-necrosis-factor-receptor-associated periodic syndrome","tumour-necrosis-factor-receptor-associated periodic syndrome","32960","Tumor necrosis factor receptor 1 associated periodic syndrome",0.967
+"EMA","EU/3/26/3212","Treatment of large granular lymphocytic leukaemia","large granular lymphocytic leukaemia","512034","Large granular lymphocyte leukemia",0.943
+"FDA","245707","Treatment of Behcet's Syndrome","Behcet's Syndrome","117","Behçet disease",1
+"FDA","830721","Treatment of hantavirus Infection","hantavirus Infection","324632","Hendra virus infection",0.818
+"FDA","410913","Treatment of Nodal marginal zone lymphoma","Nodal marginal zone lymphoma","86867","Nodal marginal zone B-cell lymphoma",0.8
+"EMA","EU/3/18/2091","Treatment of noninsulinoma pancreatogenous hypoglycaemia syndrome","noninsulinoma pancreatogenous hypoglycaemia syndrome","276608","Non-insulinoma pancreatogenous hypoglycemia syndrome",0.981
+"FDA","341711","Treatment of mutliple myeloma","mutliple myeloma","29073","Multiple myeloma",0.938
+"FDA","403813","Treatment of Extranodal marginal zone lymphoma (mucosa-associated lymphatic tissue, MALT)","Extranodal marginal zone lymphoma","52417","MALT lymphoma",0.825
+"EMA","EU/3/03/144","Treatment of congenital ichthyoses","congenital ichthyoses","88621","Ichthyosis-prematurity syndrome",0.87
+"EMA","EU/3/20/2360","Treatment of carnitine palmitoyltransferase I deficiency","carnitine palmitoyltransferase I deficiency","157","Carnitine palmitoyltransferase II deficiency",0.977
+"FDA","400113","Management of patients with known hepatocellular carcinoma (HCC)","known hepatocellular carcinoma","210159","Adult hepatocellular carcinoma",0.833
+"EMA","EU/3/26/3224","Treatment of large B-cell lymphoma","large B-cell lymphoma","364043","ALK-positive large B-cell lymphoma",0.84
+"FDA","620817","Treatment of ocular graft-versus-host disease","ocular graft-versus-host disease","99920","Acute graft versus host disease",0.875
+"FDA","562516","Treatment of mucopolysaccharidosis IIIA","mucopolysaccharidosis IIIA","79269","Sanfilippo syndrome type A",1
+"FDA","522916","Treatment of pediatric systemic juvenile idiopathic arthritis","pediatric systemic juvenile idiopathic arthritis","85414","Systemic-onset juvenile idiopathic arthritis",0.833
+"EMA","EU/3/25/3055","Diagnosis of ATTR amyloidosis","ATTR amyloidosis","271861","Hereditary ATTR amyloidosis",0.941
+"FDA","527116","Treatment of Cushing syndrome (including hyperglycemia, nonalcoholic fatty liver disease, and nonalcoholic steatosis)","Cushing syndrome","96253","Cushing disease",1
+"FDA","688819","Treatment of symptomatic hypertrophic cardiomyopathy","symptomatic hypertrophic cardiomyopathy","217581","Lysosomal disease with hypertrophic cardiomyopathy",0.821
+"FDA","1114725","treatment of primary CoQ10 deficiency","primary CoQ10 deficiency","169464","Primary CD59 deficiency",0.833
+"FDA","224006","Treatment of multiforme glioblastoma","multiforme glioblastoma","360","Glioblastoma",1
+"FDA","122398","Treatment of primary ovarian cancer.","primary ovarian cancer","213500","Rare ovarian cancer",0.818
+"FDA","67792","Prevention of acute graft-vs-host disease following bone marrow transplantation.","acute graft-vs-host disease","99920","Acute graft versus host disease",0.871
+"FDA","969023","treatment of Idiopathic CD4+ T cell lymphocytopenia","Idiopathic CD4+ T cell lymphocytopenia","228000","Idiopathic CD4 lymphocytopenia",0.811
+"FDA","564216","Treatment of fascioliasis","fascioliasis","658909","Fasciolopsiasis",0.8
+"FDA","125099","Treatment of mitochondrial cytopathies.","mitochondrial cytopathies","206966","Mitochondrial myopathy",0.8
+"FDA","313010","For pulmonary arterial hypertension.","For pulmonary arterial hypertension","182090","Pulmonary arterial hypertension",0.886
+"EMA","EU/3/26/3274","Treatment of severe combined immunodeficiency (SCID) due to DCLRE1C (Artemis) deficiency","severe combined immunodeficiency due to DCLRE1C deficiency","275","T-B-NK+ severe combined immunodeficiency due to DCLRE1C deficiency",0.892
+"EMA","-","Treatment of non-small cell lung cancer (NSCLC) that is anaplastic lymphoma kinase (ALK)-positive","non-small cell lung cancer","70573","Small cell lung cancer",0.846
+"EMA","EU/3/21/2443","Treatment of malignant hyperthermia","malignant hyperthermia","466658","Rare disease with malignant hyperthermia",0.815
+"FDA","447114","Treatment of graft-vs-host disease","graft-vs-host disease","39812","Graft versus host disease",0.84
+"EMA","EU/3/21/2507","Treatment of osteopetrosis","osteopetrosis","399158","Osteonecrosis",0.846
+"FDA","232206","Treatment of GM-2 gangliosidoses (Tay-Sachs disease and Sandhoff disease).","GM-2 gangliosidoses","79256","GM1 gangliosidosis type 2",0.9
+"FDA","853921","Treatment of Hantavirus infection","Hantavirus infection","324632","Hendra virus infection",0.818
+"EMA","EU/3/03/164","Treatment of cocaine poisoning","cocaine poisoning","31824","Colchicine poisoning",0.8
+"EMA","EU/3/23/2825","Treatment of myelodysplastic syndromes","myelodysplastic syndromes","52688","Myelodysplastic syndrome",0.96
+"EMA","EU/3/10/798","Treatment of adrenocorticotropin-dependent Cushing's syndrome","adrenocorticotropin-dependent Cushing's syndrome","99892","ACTH-dependent Cushing syndrome",0.87
+"FDA","218406","treatment of capillary leakage syndrome","capillary leakage syndrome","188","Systemic capillary leak syndrome",0.885
+"FDA","959823","Treatment of Multiple Systems Atrophy","Multiple Systems Atrophy","102","Multiple system atrophy",0.958
+"FDA","686619","Diagnostic for the management of Aromatic L-Amino Acid Decarboxylase Deficiency","the management of Aromatic L-Amino Acid Decarboxylase Deficiency","35708","Aromatic L-amino acid decarboxylase deficiency",0.8
+"FDA","487815","treatment of cerebral cavernous malformation","cerebral cavernous malformation","46724","Brain arteriovenous malformation, nidus type",0.8
+"EMA","EU/3/07/443","Treatment of pulmonary arterial hypertension and chronic thromboembolic pulmonary hypertension","pulmonary arterial hypertension and chronic thromboembolic pulmonary hypertension","70591","Chronic thromboembolic pulmonary hypertension",0.833
+"FDA","1068425","treatment of spastic paraplegia type 49","spastic paraplegia type 49","352654","Early-onset progressive neurodegeneration-blindness-ataxia-spasticity syndrome",0.962
+"FDA","332110","Treatment of Familial Chylomicronemia","Familial Chylomicronemia","444490","Familial chylomicronemia syndrome",1
+"FDA","40089","Treatment of heparin-associated thrombocytopenia.","heparin-associated thrombocytopenia","3325","Classic heparin-induced thrombocytopenia",0.814
+"FDA","391413","Treatment of B-cell acute lymphoblastic leukemia","B-cell acute lymphoblastic leukemia","513","Acute lymphoblastic leukemia",0.8
+"EMA","EU/3/13/1127","Treatment of B-cell acute lymphoblastic leukaemia","B-cell acute lymphoblastic leukaemia","513","Acute lymphoblastic leukemia",0.8
+"FDA","180503","Treatment of patients with primary immune deficiency (PID) that are intolerant to immune globulin intravenous (IGIV) due to severe adverse events or poor venous access","primary immune deficiency","101997","Primary immunodeficiency",0.92
+"EMA","EU/3/13/1161","Treatment of carbamoyl-phosphate synthase-1 deficiency","carbamoyl-phosphate synthase-1 deficiency","147","Carbamoyl-phosphate synthetase 1 deficiency",0.953
+"FDA","412913","Treatment of hyperimmunoglobulinemia D and periodic fever syndrome","hyperimmunoglobulinemia D and periodic fever syndrome","343","Hyperimmunoglobulinemia D with periodic fever",1
+"EMA","EU/3/19/2224","Treatment of CDKL5 deficiency disorder","of CDKL5 deficiency disorder","505652","CDKL5-deficiency disorder",1
+"FDA","759120","Treatment of Thymic Epithelial Tumors","Thymic Epithelial Tumors","3398","Thymic epithelial neoplasm",0.958
+"EMA","EU/3/23/2883","alpha-thalassaemia X-linked intellectual disability syndrome (due to mutations in the ATRX gene)","alpha-thalassaemia X-linked intellectual disability syndrome","847","X-linked alpha-thalassemia-intellectual disability syndrome",1
+"FDA","957723","Treatment of acute lymphoblastic leukemia and lymphoblastic lymphoma","acute lymphoblastic leukemia and lymphoblastic lymphoma","513","Acute lymphoblastic leukemia",1
+"FDA","103797","Treatment of patients with Duchenne's muscular dystrophy and Becker's muscular dystrophy.","Duchenne's muscular dystrophy and Becker's muscular dystrophy","262","Duchenne and Becker muscular dystrophy",1
+"FDA","433814","Mucopolysaccharidosis III-B (Sanfilippo Syndrome Type B)","Mucopolysaccharidosis III-B","581","Mucopolysaccharidosis type 3",0.926
+"EMA","EU/3/01/072","Treatment of off-periods in Parkinson's disease not responding  to other oral treatment","off-periods in Parkinson's disease not responding to other oral treatment","391655","Off-periods in Parkinson disease not responding to oral treatment",0.915
+"FDA","1090825","treatment of limb girdle muscular dystrophy R9/2I","limb girdle muscular dystrophy R9/2I","34515","FKRP-related limb-girdle muscular dystrophy R9",0.917
+"FDA","909822","Treatment of juvenile X-linked retinoschisis","juvenile X-linked retinoschisis","792","X-linked retinoschisis",1
+"EMA","EU/3/05/264","Treatment of 5q spinal muscular atrophy","5q spinal muscular atrophy","83420","Proximal spinal muscular atrophy type 4",0.828

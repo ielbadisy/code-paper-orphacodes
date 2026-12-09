@@ -1,0 +1,47 @@
+
+Attaching package: ‘basetable’
+
+The following objects are masked from ‘package:stats’:
+
+    aggregate, profile
+
+The following objects are masked from ‘package:utils’:
+
+    stack, unstack
+
+The following objects are masked from ‘package:base’:
+
+    colnames, drop, merge, rownames, split, subset, transform,
+    truncate, within
+
+Warning message:
+Supplementary Orphadata products are current, not pinned to 2026; see
+meta$products. 
+    source exact synonym fuzzy ambiguous none     n coded coded_pct
+EMA    EMA  1779     308   152        16 1055  3310  2239      67.6
+FDA    FDA  3558     447   246        32 4003  8286  4251      51.3
+1     Both  5337     755   398        48 5058 11596  6490      56.0
+ema_diseases fda_diseases         both     ema_only     fda_only 
+         435          538          320          115          218 
+
+         Acute myeloid leukemia                Multiple myeloma 
+                            318                             228 
+  Amyotrophic lateral sclerosis                 Cystic fibrosis 
+                            217                             168 
+       Hepatocellular carcinoma     Duchenne muscular dystrophy 
+                            157                             150 
+  Idiopathic pulmonary fibrosis                     Glial tumor 
+                            142                             137 
+            Soft tissue sarcoma    Acute lymphoblastic leukemia 
+                            121                             110 
+            Sickle cell disease          Small cell lung cancer 
+                            101                              90 
+             Systemic sclerosis Pulmonary arterial hypertension 
+                             88                              86 
+           Retinitis pigmentosa 
+                             86 
+null device 
+          1 
+null device 
+          1 
+runtime of orphastandardize(): 49.4 s for 11596 designations

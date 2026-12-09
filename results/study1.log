@@ -1,0 +1,46 @@
+
+Attaching package: ‘basetable’
+
+The following objects are masked from ‘package:stats’:
+
+    aggregate, profile
+
+The following objects are masked from ‘package:utils’:
+
+    stack, unstack
+
+The following objects are masked from ‘package:base’:
+
+    colnames, drop, merge, rownames, split, subset, transform,
+    truncate, within
+
+  from   to entities_from entities_to added removed renamed status_changes
+1 2019 2020         10352       10468   126      10     223            155
+2 2020 2021         10468       10563    95       0     166             96
+3 2021 2022         10563       10675   114       2     135             62
+4 2022 2023         10675       10839   165       1     226             58
+5 2023 2024         10839       11023   184       0     203             67
+6 2024 2025         11023       11239   216       0     418             60
+7 2025 2026         11239       11645   406       0     242            114
+  deprecated obsolete non_rare reactivated level_changes parent_changes
+1         36       90        5           4            42             NA
+2         16       74        1           1            31             NA
+3          7       46        4           1            12             57
+4          8       38        7           1            13             63
+5         14       33        4           2            25             56
+6         22       24        2           5            32             70
+7         15       68        5           1            48             86
+2019 active disorder-level codes: 6148 
+# basetable: 9 x 8
+                               fate 2020 2021 2022 2023 2024 2025 2026
+1                 Active, same name 5974 5873 5795 5661 5512 5318 5169
+2                   Active, renamed   87  149  185  280  385  529  612
+3             Active, level changed   17   35   41   46   55   72   95
+4    Deprecated, replacement active   24   39   44   52   66   85   96
+5 Deprecated, no active replacement    0    0    0    0    0    0    0
+6                          Obsolete   35   42   71   91  109  123  150
+7             Reclassified non-rare    5    6   10   15   19   19   24
+8                    Other inactive    0    0    0    0    0    0    0
+9                    Not in release    6    4    2    3    2    2    2
+Invalid in 2026: 272 of 6148 (4.4%) 
+Renamed but active in 2026: 612 

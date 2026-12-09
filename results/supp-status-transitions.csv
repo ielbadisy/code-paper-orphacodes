@@ -1,0 +1,54 @@
+"from","to","status_old","status_new","n"
+"2019","2020","Active","Inactive: Obsolete",90
+"2019","2020","Active","Inactive: Deprecated",36
+"2019","2020","Active","Active: Historic",19
+"2019","2020","Active","Inactive: Non rare disease in Europe",5
+"2019","2020","Inactive: Obsolete","Active",3
+"2019","2020","Active: Historic","Active",1
+"2019","2020","Inactive: Non rare disease in Europe","Active",1
+"2020","2021","Active","Inactive: Obsolete",73
+"2020","2021","Active","Inactive: Deprecated",16
+"2020","2021","Active","Active: Historic",4
+"2020","2021","Active","Inactive: Non rare disease in Europe",1
+"2020","2021","Inactive: Deprecated","Active",1
+"2020","2021","Inactive: Deprecated","Inactive: Obsolete",1
+"2021","2022","Active","Inactive: Obsolete",43
+"2021","2022","Active","Inactive: Deprecated",7
+"2021","2022","Active","Active: Historic",4
+"2021","2022","Active","Inactive: Non rare disease in Europe",4
+"2021","2022","Active: Historic","Inactive: Obsolete",3
+"2021","2022","Inactive: Non rare disease in Europe","Active",1
+"2022","2023","Active","Inactive: Obsolete",37
+"2022","2023","Active","Inactive: Deprecated",8
+"2022","2023","Active","Inactive: Non rare disease in Europe",7
+"2022","2023","Active","Active: Historic",4
+"2022","2023","Active: Historic","Inactive: Obsolete",1
+"2022","2023","Inactive: Obsolete","Active",1
+"2023","2024","Active","Inactive: Obsolete",31
+"2023","2024","Active","Active: Historic",13
+"2023","2024","Active","Inactive: Deprecated",12
+"2023","2024","Active","Inactive: Non rare disease in Europe",4
+"2023","2024","Active: Historic","Inactive: Deprecated",2
+"2023","2024","Active: Historic","Inactive: Obsolete",2
+"2023","2024","Active: Historic","Active",1
+"2023","2024","Inactive: Non rare disease in Europe","Active",1
+"2023","2024","Inactive: Obsolete","Active",1
+"2024","2025","Active","Inactive: Obsolete",22
+"2024","2025","Active","Inactive: Deprecated",21
+"2024","2025","Active","Active: Historic",6
+"2024","2025","Inactive: Obsolete","Active",3
+"2024","2025","Active","Inactive: Non rare disease in Europe",2
+"2024","2025","Active: Historic","Active",1
+"2024","2025","Active: Historic","Inactive: Deprecated",1
+"2024","2025","Active: Historic","Inactive: Obsolete",1
+"2024","2025","Inactive: Deprecated","Active",1
+"2024","2025","Inactive: Non rare disease in Europe","Active",1
+"2024","2025","Inactive: Non rare disease in Europe","Inactive: Obsolete",1
+"2025","2026","Active","Inactive: Obsolete",64
+"2025","2026","Active","Active: Historic",24
+"2025","2026","Active","Inactive: Deprecated",14
+"2025","2026","Active","Inactive: Non rare disease in Europe",5
+"2025","2026","Active: Historic","Inactive: Obsolete",4
+"2025","2026","Active: Historic","Active",1
+"2025","2026","Active: Historic","Inactive: Deprecated",1
+"2025","2026","Inactive: Deprecated","Active",1
