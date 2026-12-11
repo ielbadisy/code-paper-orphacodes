@@ -1,0 +1,20 @@
+
+> library(orphacodes)
+
+> db <- orphafetch("2026")
+v Loaded cached release 2026 (en) from '~/.cache/R/orphacodes/2026-en-v2'.
+
+> qc <- orphaqc(orphademo, code = "diagnosis_code", 
++     id = "patient_id", db = db)
+
+> h <- orphaharmonize(orphademo, code = "diagnosis_code", 
++     disease = "diagnosis", db = db)
+
+> n <- orphaaggregate(h, code = "orphacode", level = "disorder", 
++     id = "patient_id", db = db)
+
+> orphacite(db)
+                                                                                                                                          orphanet 
+               "Orphanet: an online rare disease and orphan drug data base. INSERM 1999. Available on https://www.orpha.net. Accessed 2026-11-17." 
+                                                                                                                                         orphadata 
+"Orphadata: Free access data from Orphanet. INSERM 1999. Available on https://www.orphadata.com. Data version 1.3.42 / 4.1.8 [2025-03-03] (2026)." 
