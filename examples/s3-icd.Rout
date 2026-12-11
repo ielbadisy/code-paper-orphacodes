@@ -1,0 +1,49 @@
+
+> library(orphacodes)
+
+> db <- orphafetch("2026")
+v Loaded cached release 2026 (en) from '~/.cache/R/orphacodes/2026-en-v2'.
+
+> dis <- db$disorders$orphacode[db$disorders$active & 
++     db$disorders$level == "Disorder"]
+
+> length(dis)
+[1] 6659
+
+> m <- orphamap(dis, to = "ICD10", db = db, best = TRUE)
+
+> table(m$relation)
+
+BTNT    E   ND NTBT 
+ 179  410    3 5873 
+
+> q <- orphafrom("Q87.8", from = "ICD10", db = db)
+
+> q <- q[q$level == "Disorder", ]
+
+> nrow(q)
+[1] 542
+
+> head(q[, c("orphacode", "name", "relation")])
+# basetable: 6 x 3
+  orphacode
+1    436245
+2    166035
+3    166108
+4    163971
+5    163976
+6    163979
+                                                                                   name
+1 Retinitis pigmentosa-juvenile cataract-short stature-intellectual disability syndrome
+2                             Brachydactyly-short stature-retinitis pigmentosa syndrome
+3                                                                   Birk-Barel syndrome
+4                                       X-linked intellectual disability, Cilliers type
+5                                       X-linked intellectual disability, Van Esch type
+6                         X-linked intellectual disability-craniofacioskeletal syndrome
+  relation
+1     BTNT
+2     NTBT
+3     NTBT
+4     NTBT
+5     NTBT
+6     NTBT
